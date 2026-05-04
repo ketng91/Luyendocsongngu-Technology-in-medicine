@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Technology in medicine
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  Arising from the mid-to-late 20th-century integration of computer technology into medicine, digital health has become a transformative force in modern healthcare landscape.
+  <div class="vi">(Xuất phát từ sự tích hợp công nghệ máy tính vào y học từ giữa đến cuối thế kỷ 20, y tế số đã trở thành một lực lượng mang tính chuyển đổi trong bối cảnh chăm sóc sức khỏe hiện đại.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  According to the World Health Organization, it involves using technology and internet-based tools for diagnosing, monitoring, and preventing diseases.
+  <div class="vi">(Theo Tổ chức Y tế Thế giới, y tế số bao gồm việc sử dụng công nghệ và các công cụ dựa trên Internet để chẩn đoán, theo dõi và phòng ngừa bệnh.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  By applying these strategic tools, medical professionals can improve patient care and health outcomes for entire populations.
+  <div class="vi">(Bằng cách áp dụng những công cụ chiến lược này, các chuyên gia y tế có thể cải thiện việc chăm sóc bệnh nhân và kết quả sức khỏe cho toàn bộ cộng đồng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  This shift was especially vital during the COVID-19 pandemic, where telemedicine helped maintain services and strengthen epidemic surveillance.
+  <div class="vi">(Sự chuyển đổi này đặc biệt quan trọng trong đại dịch COVID-19, khi khám chữa bệnh từ xa giúp duy trì dịch vụ và tăng cường giám sát dịch bệnh.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Traditional systems often struggle with diagnostic errors and unfair resource allocation.
+  <div class="vi">(Các hệ thống truyền thống thường gặp khó khăn với sai sót chẩn đoán và phân bổ nguồn lực không công bằng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Digital tools, such as Electronic Health Records (EHRs), solve these problems by centralizing medical data and allowing patients to participate more actively in their own care.
+  <div class="vi">(Các công cụ số như hồ sơ sức khỏe điện tử (EHRs) giải quyết những vấn đề này bằng cách tập trung dữ liệu y tế và cho phép bệnh nhân tham gia tích cực hơn vào việc chăm sóc của mình.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  These devices allow doctors to make more accurate decisions based on real-time information.
+  <div class="vi">(Những công cụ này cho phép bác sĩ đưa ra quyết định chính xác hơn dựa trên thông tin thời gian thực.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Furthermore, digital therapeutics can lower costs and reduce regional gaps in access, making quality care available to more people.
+  <div class="vi">(Hơn nữa, liệu pháp số có thể giảm chi phí và thu hẹp khoảng cách tiếp cận giữa các khu vực, giúp nhiều người được tiếp cận dịch vụ chăm sóc chất lượng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Remote Patient Monitoring (RPM) systems are especially effective for managing chronic conditions.
+  <div class="vi">(Các hệ thống theo dõi bệnh nhân từ xa (RPM) đặc biệt hiệu quả trong việc quản lý các bệnh mãn tính.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  These systems collect data continuously, providing early warnings that can reduce heart failure readmissions by up to 22%.
+  <div class="vi">(Những hệ thống này thu thập dữ liệu liên tục, cung cấp cảnh báo sớm có thể giảm tỷ lệ tái nhập viện do suy tim tới 22%.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Modern implementations also rely on artificial intelligence and sensor networks to turn data into useful clinical insights.
+  <div class="vi">(Các ứng dụng hiện đại cũng dựa vào trí tuệ nhân tạo và mạng lưới cảm biến để chuyển dữ liệu thành những hiểu biết lâm sàng hữu ích.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  To be successful, these systems must ensure that data remains secure and private.
+  <div class="vi">(Để thành công, các hệ thống này phải đảm bảo dữ liệu luôn được bảo mật và riêng tư.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  While it seems modern, the roots of this field go back to the mid-20th century with early telemedicine experiments in 1959.
+  <div class="vi">(Mặc dù có vẻ hiện đại, lĩnh vực này có nguồn gốc từ giữa thế kỷ 20 với các thí nghiệm khám chữa bệnh từ xa đầu tiên vào năm 1959.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  Today, the ecosystem includes wearable devices and big data analytics.
+  <div class="vi">(Ngày nay, hệ sinh thái này bao gồm các thiết bị đeo và phân tích dữ liệu lớn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  As healthcare organizations adopt these trends, international policies now focus on building resilient systems that are both sustainable and fair.
+  <div class="vi">(Khi các tổ chức y tế áp dụng những xu hướng này, các chính sách quốc tế hiện tập trung vào việc xây dựng các hệ thống bền vững, linh hoạt và công bằng.)</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
